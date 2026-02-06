@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7EC8\u5C40\u4E4B\u62185\u670827.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|solutionrelative:\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7EC8\u5C40\u4E4B\u62185\u670827.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|solutionrelative:\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|solutionrelative:\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|solutionrelative:\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|solutionrelative:\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DB13167A-107C-4E2D-9D42-534CBC0A7799}|\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E.vcxproj|solutionrelative:\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u7EC8\u5C40\u4E4B\u62185\u670827.cpp",
+              "DocumentMoniker": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7EC8\u5C40\u4E4B\u62185\u670827.cpp",
+              "RelativeDocumentMoniker": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7EC8\u5C40\u4E4B\u62185\u670827.cpp",
+              "ToolTip": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7EC8\u5C40\u4E4B\u62185\u670827.cpp",
+              "RelativeToolTip": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7EC8\u5C40\u4E4B\u62185\u670827.cpp",
+              "ViewState": "AgIAAFoEAAAAAAAAAAAAACADAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-27T01:16:47.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp",
+              "DocumentMoniker": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp",
+              "RelativeDocumentMoniker": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp",
+              "ToolTip": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp",
+              "RelativeToolTip": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u53E6\u8F9F\u8E4A\u5F845\u670826.5.cpp",
+              "ViewState": "AgIAADEEAAAAAAAAAAAAwDkEAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-27T03:09:10.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp",
+              "DocumentMoniker": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp",
+              "RelativeDocumentMoniker": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp",
+              "ToolTip": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp",
+              "RelativeToolTip": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u6210\u738B\u8D25\u5BC7\u5C31\u6B64\u4E00\u4E3E5\u670826.cpp",
+              "ViewState": "AgIAAF8GAAAAAAAAAAAAwHIGAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-26T04:45:18.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp",
+              "DocumentMoniker": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp",
+              "RelativeDocumentMoniker": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp",
+              "ToolTip": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp",
+              "RelativeToolTip": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E8C\u6B21\u6574\u54085\u670825.cpp",
+              "ViewState": "AgIAAHYGAAAAAAAAAAAcwIkGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-25T09:24:32.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp",
+              "DocumentMoniker": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp",
+              "RelativeDocumentMoniker": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp",
+              "ToolTip": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp",
+              "RelativeToolTip": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\\u7B2C\u4E00\u6B21\u6574\u54085\u670824.cpp",
+              "ViewState": "AgIAAPkFAAAAAAAAAAAAwBEGAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-24T11:01:21.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\main.cpp",
+              "RelativeDocumentMoniker": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\main.cpp",
+              "ToolTip": "C:\\Users\\\u6D9B\\Desktop\\\u5927\u9C7C\u5403\u5C0F\u9C7C-\u7801\u529B\u5168\u5F00\\\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\main.cpp",
+              "RelativeToolTip": "\u739B\u4E3D\u5927\u4E8E\u5403\u5C0F\u4E8E\\main.cpp",
+              "ViewState": "AgIAAAEBAAAAAAAAAADwvwoBAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-05-24T05:17:47.408Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

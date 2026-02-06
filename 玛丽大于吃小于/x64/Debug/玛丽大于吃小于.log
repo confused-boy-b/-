@@ -1,0 +1,70 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(534,5): warning MSB8028: 中间目录(x64\Debug\)包含从另一个项目(玛丽大于吃小于.vcxproj, 玛丽大于鱼吃小鱼.vcxproj)共享的文件。   这会导致错误的清除和重新生成行为。
+  main.cpp
+  另辟蹊径5月26.5.cpp
+  成王败寇就此一举5月26.cpp
+  第一次整合5月24.cpp
+  第二次整合5月25.cpp
+  终局之战5月27.cpp
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(702,22): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(702,47): warning C4244: “初始化”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(751,32): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(757,31): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(779,44): warning C4244: “=”: 从“time_t”转换到“clock_t”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(802,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(802,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(802,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(802,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(802,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(802,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(804,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(804,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(804,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(804,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(804,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(804,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(806,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(806,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(806,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(806,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(806,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(806,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(808,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(808,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(808,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(808,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(808,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(808,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(812,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(812,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(812,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(812,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(812,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(812,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(814,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(814,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(814,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(814,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(814,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(814,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(816,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(816,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(816,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(816,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(816,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(816,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(818,37): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(818,32): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(818,28): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(818,24): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(818,20): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(818,16): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(850,65): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(850,46): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(851,63): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(851,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(887,77): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(887,56): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(888,71): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\玛丽大于吃小于\终局之战5月27.cpp(888,50): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+  正在生成代码...
+  玛丽大于吃小于.vcxproj -> C:\Users\涛\Desktop\大鱼吃小鱼-码力全开\x64\Debug\玛丽全开大鱼吃小鱼.exe
